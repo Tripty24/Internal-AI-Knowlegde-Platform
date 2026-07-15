@@ -1,0 +1,22 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+pypdf
+
+
+fastapi & uvicorn & python-multipart: These power your API server and allow it to accept file uploads.
+
+pydantic: This handles data validation (making sure the API gets the correct query format).
+
+langchain & langchain-community: The orchestration framework used to chunk the documents and build the RAG chain.
+
+langchain-google-genai: Connects your code directly to Google's Gemini LLM and embedding models.
+
+chromadb: Your local vector database for storing and searching through the text chunks.
+
+pypdf: The tool LangChain uses to read and extract text from the PDF file you were given.
